@@ -1,0 +1,144 @@
+{
+  "type": "vector.function",
+  "description": "Ranks YC-style startup ideas by overall quality, producing a probability distribution across ideas. Evaluates vision clarity, problem-solution fit, market opportunity, competitive positioning, and business model clarity. Higher scores indicate stronger startup potential.",
+  "input_schema": {
+    "type": "object",
+    "description": "Input for ranking YC-style startup ideas. Provide an array of structured idea objects to compare.",
+    "properties": {
+      "items": {
+        "type": "array",
+        "description": "Array of startup idea objects to rank. Each object contains structured fields from a YC-style application.",
+        "minItems": 2,
+        "items": {
+          "type": "object",
+          "description": "A structured startup idea with YC application fields",
+          "properties": {
+            "what_company_does": {
+              "type": "string",
+              "description": "50-character description of what the company does - the elevator pitch compression"
+            },
+            "what_company_will_make": {
+              "type": "string",
+              "description": "Full description of what the company will make/build"
+            },
+            "why_pick_idea": {
+              "type": "string",
+              "description": "Why the founders picked this idea - motivation, insight, domain expertise"
+            },
+            "who_are_competitors": {
+              "type": "string",
+              "description": "Description of competitors and competitive landscape"
+            },
+            "money": {
+              "type": "string",
+              "description": "Revenue model and market size description"
+            },
+            "category": {
+              "type": "string",
+              "description": "Business category",
+              "enum": [
+                "B2B SaaS",
+                "Consumer",
+                "Fintech",
+                "Healthcare",
+                "Marketplace",
+                "Developer Tools",
+                "AI/ML",
+                "Hardware",
+                "Education",
+                "Other"
+              ]
+            }
+          },
+          "required": [
+            "what_company_does",
+            "what_company_will_make",
+            "why_pick_idea",
+            "who_are_competitors",
+            "money",
+            "category"
+          ]
+        }
+      }
+    },
+    "required": [
+      "items"
+    ]
+  },
+  "input_maps": [
+    {
+      "$starlark": "input['items']"
+    }
+  ],
+  "tasks": [
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "vision-clarity-ranker",
+      "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+      "input": {
+        "$starlark": "{'items': [{'what_company_does': item['what_company_does'], 'what_company_will_make': item['what_company_will_make']} for item in input['items']]}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "problem-solution-fit-ranker",
+      "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+      "input": {
+        "$starlark": "{'items': [{'what_company_will_make': item['what_company_will_make'], 'why_pick_idea': item['why_pick_idea']} for item in input['items']]}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "market-opportunity-ranker",
+      "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+      "input": {
+        "$starlark": "{'items': [{'money': item['money'], 'what_company_will_make': item['what_company_will_make'], 'category': item['category']} for item in input['items']]}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "yc-competitive-ranker",
+      "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+      "input": {
+        "$starlark": "{'items': [{'who_are_competitors': item['who_are_competitors'], 'what_company_will_make': item['what_company_will_make']} for item in input['items']]}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    },
+    {
+      "type": "vector.function",
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "business-model-clarity-ranker",
+      "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+      "input": {
+        "$starlark": "{'items': [{'money': item['money'], 'what_company_will_make': item['what_company_will_make'], 'category': item['category']} for item in input['items']]}"
+      },
+      "output": {
+        "$starlark": "output"
+      }
+    }
+  ],
+  "output_length": {
+    "$starlark": "len(input['items'])"
+  },
+  "input_split": {
+    "$starlark": "[{'items': [item]} for item in input['items']]"
+  },
+  "input_merge": {
+    "$starlark": "{'items': [sub['items'][0] for sub in input]}"
+  }
+}

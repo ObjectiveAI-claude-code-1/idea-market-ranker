@@ -1,0 +1,1522 @@
+[
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "Instant background checks for gig economy",
+          "what_company_will_make": "API that lets gig platforms verify worker backgrounds in under 60 seconds, not days. We aggregate data from court records, DMV, and social security verification into a single call. Gig companies currently lose 30% of applicants during the 3-5 day background check wait.",
+          "why_pick_idea": "I ran operations at DoorDash and watched us lose thousands of drivers during onboarding delays. Built internal tools that cut our check time from 5 days to 2. Now productizing for all gig platforms.",
+          "who_are_competitors": "Checkr is the incumbent ($100M+ revenue) but optimized for enterprise hiring, not gig speed. Sterling and HireRight are even slower. We're 10x faster because we built specifically for the gig use case - partial checks that clear workers for low-risk tasks immediately.",
+          "money": "SaaS API pricing at $15/check vs Checkr's $35. 50M gig workers in US, 200M globally. Platforms do checks on 100% of workers. TAM of $3B in US alone. Starting with food delivery (DoorDash, Uber Eats, Instacart) where speed matters most.",
+          "category": "B2B SaaS"
+        },
+        {
+          "what_company_does": "AI-powered solutions for businesses",
+          "what_company_will_make": "We use cutting-edge AI and machine learning to help businesses be more efficient. Our platform leverages the latest in neural networks and deep learning to provide actionable insights.",
+          "why_pick_idea": "AI is the future and every business needs it. We want to help democratize AI for everyone.",
+          "who_are_competitors": "No direct competitors - we're creating a new category.",
+          "money": "Enterprise SaaS model. AI market is $500B by 2025.",
+          "category": "AI/ML"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "Instant background checks for gig economy",
+              "what_company_will_make": "API that lets gig platforms verify worker backgrounds in under 60 seconds, not days. We aggregate data from court records, DMV, and social security verification into a single call. Gig companies currently lose 30% of applicants during the 3-5 day background check wait."
+            },
+            {
+              "what_company_does": "AI-powered solutions for businesses",
+              "what_company_will_make": "We use cutting-edge AI and machine learning to help businesses be more efficient. Our platform leverages the latest in neural networks and deep learning to provide actionable insights."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "API that lets gig platforms verify worker backgrounds in under 60 seconds, not days. We aggregate data from court records, DMV, and social security verification into a single call. Gig companies currently lose 30% of applicants during the 3-5 day background check wait.",
+              "why_pick_idea": "I ran operations at DoorDash and watched us lose thousands of drivers during onboarding delays. Built internal tools that cut our check time from 5 days to 2. Now productizing for all gig platforms."
+            },
+            {
+              "what_company_will_make": "We use cutting-edge AI and machine learning to help businesses be more efficient. Our platform leverages the latest in neural networks and deep learning to provide actionable insights.",
+              "why_pick_idea": "AI is the future and every business needs it. We want to help democratize AI for everyone."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "SaaS API pricing at $15/check vs Checkr's $35. 50M gig workers in US, 200M globally. Platforms do checks on 100% of workers. TAM of $3B in US alone. Starting with food delivery (DoorDash, Uber Eats, Instacart) where speed matters most.",
+              "what_company_will_make": "API that lets gig platforms verify worker backgrounds in under 60 seconds, not days. We aggregate data from court records, DMV, and social security verification into a single call. Gig companies currently lose 30% of applicants during the 3-5 day background check wait.",
+              "category": "B2B SaaS"
+            },
+            {
+              "money": "Enterprise SaaS model. AI market is $500B by 2025.",
+              "what_company_will_make": "We use cutting-edge AI and machine learning to help businesses be more efficient. Our platform leverages the latest in neural networks and deep learning to provide actionable insights.",
+              "category": "AI/ML"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Checkr is the incumbent ($100M+ revenue) but optimized for enterprise hiring, not gig speed. Sterling and HireRight are even slower. We're 10x faster because we built specifically for the gig use case - partial checks that clear workers for low-risk tasks immediately.",
+              "what_company_will_make": "API that lets gig platforms verify worker backgrounds in under 60 seconds, not days. We aggregate data from court records, DMV, and social security verification into a single call. Gig companies currently lose 30% of applicants during the 3-5 day background check wait."
+            },
+            {
+              "who_are_competitors": "No direct competitors - we're creating a new category.",
+              "what_company_will_make": "We use cutting-edge AI and machine learning to help businesses be more efficient. Our platform leverages the latest in neural networks and deep learning to provide actionable insights."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "SaaS API pricing at $15/check vs Checkr's $35. 50M gig workers in US, 200M globally. Platforms do checks on 100% of workers. TAM of $3B in US alone. Starting with food delivery (DoorDash, Uber Eats, Instacart) where speed matters most.",
+              "what_company_will_make": "API that lets gig platforms verify worker backgrounds in under 60 seconds, not days. We aggregate data from court records, DMV, and social security verification into a single call. Gig companies currently lose 30% of applicants during the 3-5 day background check wait.",
+              "category": "B2B SaaS"
+            },
+            {
+              "money": "Enterprise SaaS model. AI market is $500B by 2025.",
+              "what_company_will_make": "We use cutting-edge AI and machine learning to help businesses be more efficient. Our platform leverages the latest in neural networks and deep learning to provide actionable insights.",
+              "category": "AI/ML"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "Automated compliance for crypto startups",
+          "what_company_will_make": "Compliance-as-a-service for crypto companies. We handle KYC/AML, licensing applications, and ongoing reporting across 50+ jurisdictions. Crypto startups spend $500K+ and 6 months on compliance before launching.",
+          "why_pick_idea": "Was compliance counsel at Coinbase during our state-by-state licensing. Built internal tools that cut licensing time 60%. Crypto compliance is still a nightmare for new entrants.",
+          "who_are_competitors": "Chainalysis and Elliptic do transaction monitoring but not full compliance ops. Law firms charge $1000/hr. We're the first to productize the full compliance stack.",
+          "money": "Monthly SaaS $5K-50K based on transaction volume. 10,000 crypto companies globally, growing 40% YoY. Starting with US exchanges and expanding to DeFi protocols.",
+          "category": "Fintech"
+        },
+        {
+          "what_company_does": "Remote patient monitoring for chronic disease",
+          "what_company_will_make": "Platform connecting patients with chronic conditions to their care teams via continuous monitoring. Wearables + app + clinician dashboard. Catches deterioration before hospitalization.",
+          "why_pick_idea": "ER physician for 10 years. 80% of my CHF readmissions were preventable with earlier intervention. Built a pilot at my hospital that reduced readmissions 40%.",
+          "who_are_competitors": "Livongo (acquired $18B) proved the model for diabetes. Omada does prevention. We focus on post-diagnosis management for heart failure, COPD, CKD - where readmission costs are highest.",
+          "money": "B2B2C - health systems pay per patient monitored, $200/month. 60M Americans with conditions we target. CMS now reimburses remote monitoring codes. Starting with 3 health system pilots.",
+          "category": "Healthcare"
+        },
+        {
+          "what_company_does": "No-code internal tools for ops teams",
+          "what_company_will_make": "Visual builder for operations teams to create internal tools without engineering. Connect to databases, APIs, build forms and dashboards. Deploy in hours not months.",
+          "why_pick_idea": "Led ops at Stripe. Every project required begging engineering for internal tools. Built hacky spreadsheet solutions. Ops teams everywhere have this problem.",
+          "who_are_competitors": "Retool is the leader ($1B+ valuation) but requires SQL knowledge. Airtable is too limited. We're Retool for non-technical ops people - true no-code.",
+          "money": "Seat-based SaaS, $50/user/month. Every company with 50+ employees has ops teams needing tools. 500K target companies in US. Land with ops, expand to whole company.",
+          "category": "B2B SaaS"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "Automated compliance for crypto startups",
+              "what_company_will_make": "Compliance-as-a-service for crypto companies. We handle KYC/AML, licensing applications, and ongoing reporting across 50+ jurisdictions. Crypto startups spend $500K+ and 6 months on compliance before launching."
+            },
+            {
+              "what_company_does": "Remote patient monitoring for chronic disease",
+              "what_company_will_make": "Platform connecting patients with chronic conditions to their care teams via continuous monitoring. Wearables + app + clinician dashboard. Catches deterioration before hospitalization."
+            },
+            {
+              "what_company_does": "No-code internal tools for ops teams",
+              "what_company_will_make": "Visual builder for operations teams to create internal tools without engineering. Connect to databases, APIs, build forms and dashboards. Deploy in hours not months."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "Compliance-as-a-service for crypto companies. We handle KYC/AML, licensing applications, and ongoing reporting across 50+ jurisdictions. Crypto startups spend $500K+ and 6 months on compliance before launching.",
+              "why_pick_idea": "Was compliance counsel at Coinbase during our state-by-state licensing. Built internal tools that cut licensing time 60%. Crypto compliance is still a nightmare for new entrants."
+            },
+            {
+              "what_company_will_make": "Platform connecting patients with chronic conditions to their care teams via continuous monitoring. Wearables + app + clinician dashboard. Catches deterioration before hospitalization.",
+              "why_pick_idea": "ER physician for 10 years. 80% of my CHF readmissions were preventable with earlier intervention. Built a pilot at my hospital that reduced readmissions 40%."
+            },
+            {
+              "what_company_will_make": "Visual builder for operations teams to create internal tools without engineering. Connect to databases, APIs, build forms and dashboards. Deploy in hours not months.",
+              "why_pick_idea": "Led ops at Stripe. Every project required begging engineering for internal tools. Built hacky spreadsheet solutions. Ops teams everywhere have this problem."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "Monthly SaaS $5K-50K based on transaction volume. 10,000 crypto companies globally, growing 40% YoY. Starting with US exchanges and expanding to DeFi protocols.",
+              "what_company_will_make": "Compliance-as-a-service for crypto companies. We handle KYC/AML, licensing applications, and ongoing reporting across 50+ jurisdictions. Crypto startups spend $500K+ and 6 months on compliance before launching.",
+              "category": "Fintech"
+            },
+            {
+              "money": "B2B2C - health systems pay per patient monitored, $200/month. 60M Americans with conditions we target. CMS now reimburses remote monitoring codes. Starting with 3 health system pilots.",
+              "what_company_will_make": "Platform connecting patients with chronic conditions to their care teams via continuous monitoring. Wearables + app + clinician dashboard. Catches deterioration before hospitalization.",
+              "category": "Healthcare"
+            },
+            {
+              "money": "Seat-based SaaS, $50/user/month. Every company with 50+ employees has ops teams needing tools. 500K target companies in US. Land with ops, expand to whole company.",
+              "what_company_will_make": "Visual builder for operations teams to create internal tools without engineering. Connect to databases, APIs, build forms and dashboards. Deploy in hours not months.",
+              "category": "B2B SaaS"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Chainalysis and Elliptic do transaction monitoring but not full compliance ops. Law firms charge $1000/hr. We're the first to productize the full compliance stack.",
+              "what_company_will_make": "Compliance-as-a-service for crypto companies. We handle KYC/AML, licensing applications, and ongoing reporting across 50+ jurisdictions. Crypto startups spend $500K+ and 6 months on compliance before launching."
+            },
+            {
+              "who_are_competitors": "Livongo (acquired $18B) proved the model for diabetes. Omada does prevention. We focus on post-diagnosis management for heart failure, COPD, CKD - where readmission costs are highest.",
+              "what_company_will_make": "Platform connecting patients with chronic conditions to their care teams via continuous monitoring. Wearables + app + clinician dashboard. Catches deterioration before hospitalization."
+            },
+            {
+              "who_are_competitors": "Retool is the leader ($1B+ valuation) but requires SQL knowledge. Airtable is too limited. We're Retool for non-technical ops people - true no-code.",
+              "what_company_will_make": "Visual builder for operations teams to create internal tools without engineering. Connect to databases, APIs, build forms and dashboards. Deploy in hours not months."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "Monthly SaaS $5K-50K based on transaction volume. 10,000 crypto companies globally, growing 40% YoY. Starting with US exchanges and expanding to DeFi protocols.",
+              "what_company_will_make": "Compliance-as-a-service for crypto companies. We handle KYC/AML, licensing applications, and ongoing reporting across 50+ jurisdictions. Crypto startups spend $500K+ and 6 months on compliance before launching.",
+              "category": "Fintech"
+            },
+            {
+              "money": "B2B2C - health systems pay per patient monitored, $200/month. 60M Americans with conditions we target. CMS now reimburses remote monitoring codes. Starting with 3 health system pilots.",
+              "what_company_will_make": "Platform connecting patients with chronic conditions to their care teams via continuous monitoring. Wearables + app + clinician dashboard. Catches deterioration before hospitalization.",
+              "category": "Healthcare"
+            },
+            {
+              "money": "Seat-based SaaS, $50/user/month. Every company with 50+ employees has ops teams needing tools. 500K target companies in US. Land with ops, expand to whole company.",
+              "what_company_will_make": "Visual builder for operations teams to create internal tools without engineering. Connect to databases, APIs, build forms and dashboards. Deploy in hours not months.",
+              "category": "B2B SaaS"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 3
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "GitHub for hardware engineers",
+          "what_company_will_make": "Version control and collaboration platform for hardware design files - PCB layouts, CAD models, BOMs. Hardware teams use Dropbox and email. We bring software development workflows to hardware.",
+          "why_pick_idea": "Hardware engineer at Apple for 8 years. Our team's version control was literally numbered folders on a shared drive. Every hardware company has this problem.",
+          "who_are_competitors": "Altium 365 is trying but it's tied to their CAD tool. We're CAD-agnostic. Git doesn't work for binary files. Onshape does CAD but not full PLM.",
+          "money": "Seat-based, $100/user/month. 2M hardware engineers globally. Starting with consumer electronics where iteration speed matters.",
+          "category": "Developer Tools"
+        },
+        {
+          "what_company_does": "Sustainable packaging marketplace",
+          "what_company_will_make": "B2B marketplace connecting brands with sustainable packaging suppliers. Brands want eco-friendly packaging but can't find suppliers. We aggregate and vet sustainable options.",
+          "why_pick_idea": "Sustainability is important to me personally. Saw an article about plastic waste and wanted to help.",
+          "who_are_competitors": "There are some packaging distributors but they don't focus on sustainability.",
+          "money": "Take 10% of transactions. Packaging is a $1T market. Even 1% sustainable is $10B.",
+          "category": "Marketplace"
+        },
+        {
+          "what_company_does": "AI tutoring for K-12 math",
+          "what_company_will_make": "Personalized AI math tutor that adapts to each student's level and learning style. Uses GPT-4 to explain concepts in multiple ways until students understand. Homework help + concept mastery.",
+          "why_pick_idea": "Former math teacher, saw how one-on-one tutoring transforms struggling students. AI can finally deliver personalized attention at scale.",
+          "who_are_competitors": "Khan Academy is free but passive video. Photomath solves problems but doesn't teach. Kumon is expensive and rigid. We're adaptive and conversational.",
+          "money": "Consumer subscription $20/month or school licenses $5/student/month. 50M K-12 students in US. Parents spend $12B/year on tutoring.",
+          "category": "Education"
+        },
+        {
+          "what_company_does": "Blockchain loyalty points platform",
+          "what_company_will_make": "Decentralized loyalty points that work across all merchants using Web3 technology. Customers earn universal tokens redeemable anywhere. Smart contracts ensure trustless redemption.",
+          "why_pick_idea": "I have points stuck in 20 different programs. Web3 can solve fragmented loyalty.",
+          "who_are_competitors": "No competitors doing blockchain loyalty at scale.",
+          "money": "Transaction fees on point redemptions. Loyalty market is $200B.",
+          "category": "Fintech"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "GitHub for hardware engineers",
+              "what_company_will_make": "Version control and collaboration platform for hardware design files - PCB layouts, CAD models, BOMs. Hardware teams use Dropbox and email. We bring software development workflows to hardware."
+            },
+            {
+              "what_company_does": "Sustainable packaging marketplace",
+              "what_company_will_make": "B2B marketplace connecting brands with sustainable packaging suppliers. Brands want eco-friendly packaging but can't find suppliers. We aggregate and vet sustainable options."
+            },
+            {
+              "what_company_does": "AI tutoring for K-12 math",
+              "what_company_will_make": "Personalized AI math tutor that adapts to each student's level and learning style. Uses GPT-4 to explain concepts in multiple ways until students understand. Homework help + concept mastery."
+            },
+            {
+              "what_company_does": "Blockchain loyalty points platform",
+              "what_company_will_make": "Decentralized loyalty points that work across all merchants using Web3 technology. Customers earn universal tokens redeemable anywhere. Smart contracts ensure trustless redemption."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "Version control and collaboration platform for hardware design files - PCB layouts, CAD models, BOMs. Hardware teams use Dropbox and email. We bring software development workflows to hardware.",
+              "why_pick_idea": "Hardware engineer at Apple for 8 years. Our team's version control was literally numbered folders on a shared drive. Every hardware company has this problem."
+            },
+            {
+              "what_company_will_make": "B2B marketplace connecting brands with sustainable packaging suppliers. Brands want eco-friendly packaging but can't find suppliers. We aggregate and vet sustainable options.",
+              "why_pick_idea": "Sustainability is important to me personally. Saw an article about plastic waste and wanted to help."
+            },
+            {
+              "what_company_will_make": "Personalized AI math tutor that adapts to each student's level and learning style. Uses GPT-4 to explain concepts in multiple ways until students understand. Homework help + concept mastery.",
+              "why_pick_idea": "Former math teacher, saw how one-on-one tutoring transforms struggling students. AI can finally deliver personalized attention at scale."
+            },
+            {
+              "what_company_will_make": "Decentralized loyalty points that work across all merchants using Web3 technology. Customers earn universal tokens redeemable anywhere. Smart contracts ensure trustless redemption.",
+              "why_pick_idea": "I have points stuck in 20 different programs. Web3 can solve fragmented loyalty."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "Seat-based, $100/user/month. 2M hardware engineers globally. Starting with consumer electronics where iteration speed matters.",
+              "what_company_will_make": "Version control and collaboration platform for hardware design files - PCB layouts, CAD models, BOMs. Hardware teams use Dropbox and email. We bring software development workflows to hardware.",
+              "category": "Developer Tools"
+            },
+            {
+              "money": "Take 10% of transactions. Packaging is a $1T market. Even 1% sustainable is $10B.",
+              "what_company_will_make": "B2B marketplace connecting brands with sustainable packaging suppliers. Brands want eco-friendly packaging but can't find suppliers. We aggregate and vet sustainable options.",
+              "category": "Marketplace"
+            },
+            {
+              "money": "Consumer subscription $20/month or school licenses $5/student/month. 50M K-12 students in US. Parents spend $12B/year on tutoring.",
+              "what_company_will_make": "Personalized AI math tutor that adapts to each student's level and learning style. Uses GPT-4 to explain concepts in multiple ways until students understand. Homework help + concept mastery.",
+              "category": "Education"
+            },
+            {
+              "money": "Transaction fees on point redemptions. Loyalty market is $200B.",
+              "what_company_will_make": "Decentralized loyalty points that work across all merchants using Web3 technology. Customers earn universal tokens redeemable anywhere. Smart contracts ensure trustless redemption.",
+              "category": "Fintech"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Altium 365 is trying but it's tied to their CAD tool. We're CAD-agnostic. Git doesn't work for binary files. Onshape does CAD but not full PLM.",
+              "what_company_will_make": "Version control and collaboration platform for hardware design files - PCB layouts, CAD models, BOMs. Hardware teams use Dropbox and email. We bring software development workflows to hardware."
+            },
+            {
+              "who_are_competitors": "There are some packaging distributors but they don't focus on sustainability.",
+              "what_company_will_make": "B2B marketplace connecting brands with sustainable packaging suppliers. Brands want eco-friendly packaging but can't find suppliers. We aggregate and vet sustainable options."
+            },
+            {
+              "who_are_competitors": "Khan Academy is free but passive video. Photomath solves problems but doesn't teach. Kumon is expensive and rigid. We're adaptive and conversational.",
+              "what_company_will_make": "Personalized AI math tutor that adapts to each student's level and learning style. Uses GPT-4 to explain concepts in multiple ways until students understand. Homework help + concept mastery."
+            },
+            {
+              "who_are_competitors": "No competitors doing blockchain loyalty at scale.",
+              "what_company_will_make": "Decentralized loyalty points that work across all merchants using Web3 technology. Customers earn universal tokens redeemable anywhere. Smart contracts ensure trustless redemption."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "Seat-based, $100/user/month. 2M hardware engineers globally. Starting with consumer electronics where iteration speed matters.",
+              "what_company_will_make": "Version control and collaboration platform for hardware design files - PCB layouts, CAD models, BOMs. Hardware teams use Dropbox and email. We bring software development workflows to hardware.",
+              "category": "Developer Tools"
+            },
+            {
+              "money": "Take 10% of transactions. Packaging is a $1T market. Even 1% sustainable is $10B.",
+              "what_company_will_make": "B2B marketplace connecting brands with sustainable packaging suppliers. Brands want eco-friendly packaging but can't find suppliers. We aggregate and vet sustainable options.",
+              "category": "Marketplace"
+            },
+            {
+              "money": "Consumer subscription $20/month or school licenses $5/student/month. 50M K-12 students in US. Parents spend $12B/year on tutoring.",
+              "what_company_will_make": "Personalized AI math tutor that adapts to each student's level and learning style. Uses GPT-4 to explain concepts in multiple ways until students understand. Homework help + concept mastery.",
+              "category": "Education"
+            },
+            {
+              "money": "Transaction fees on point redemptions. Loyalty market is $200B.",
+              "what_company_will_make": "Decentralized loyalty points that work across all merchants using Web3 technology. Customers earn universal tokens redeemable anywhere. Smart contracts ensure trustless redemption.",
+              "category": "Fintech"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 4
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "Social network for pet owners",
+          "what_company_will_make": "Instagram but for pets. Post photos of your pets, follow other pets, pet influencers.",
+          "why_pick_idea": "I love my dog and think other pet owners would use this.",
+          "who_are_competitors": "Instagram has pets but isn't dedicated to them.",
+          "money": "Ads and premium features. Pet industry is huge.",
+          "category": "Consumer"
+        },
+        {
+          "what_company_does": "Uber for home repairs",
+          "what_company_will_make": "On-demand platform connecting homeowners with handymen. Request a repair, get matched with nearby worker.",
+          "why_pick_idea": "Hard to find good contractors. This would help.",
+          "who_are_competitors": "Thumbtack, Angi, TaskRabbit all do this.",
+          "money": "Take percentage of each job. Home services is $500B market.",
+          "category": "Marketplace"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "Social network for pet owners",
+              "what_company_will_make": "Instagram but for pets. Post photos of your pets, follow other pets, pet influencers."
+            },
+            {
+              "what_company_does": "Uber for home repairs",
+              "what_company_will_make": "On-demand platform connecting homeowners with handymen. Request a repair, get matched with nearby worker."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "Instagram but for pets. Post photos of your pets, follow other pets, pet influencers.",
+              "why_pick_idea": "I love my dog and think other pet owners would use this."
+            },
+            {
+              "what_company_will_make": "On-demand platform connecting homeowners with handymen. Request a repair, get matched with nearby worker.",
+              "why_pick_idea": "Hard to find good contractors. This would help."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "Ads and premium features. Pet industry is huge.",
+              "what_company_will_make": "Instagram but for pets. Post photos of your pets, follow other pets, pet influencers.",
+              "category": "Consumer"
+            },
+            {
+              "money": "Take percentage of each job. Home services is $500B market.",
+              "what_company_will_make": "On-demand platform connecting homeowners with handymen. Request a repair, get matched with nearby worker.",
+              "category": "Marketplace"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Instagram has pets but isn't dedicated to them.",
+              "what_company_will_make": "Instagram but for pets. Post photos of your pets, follow other pets, pet influencers."
+            },
+            {
+              "who_are_competitors": "Thumbtack, Angi, TaskRabbit all do this.",
+              "what_company_will_make": "On-demand platform connecting homeowners with handymen. Request a repair, get matched with nearby worker."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "Ads and premium features. Pet industry is huge.",
+              "what_company_will_make": "Instagram but for pets. Post photos of your pets, follow other pets, pet influencers.",
+              "category": "Consumer"
+            },
+            {
+              "money": "Take percentage of each job. Home services is $500B market.",
+              "what_company_will_make": "On-demand platform connecting homeowners with handymen. Request a repair, get matched with nearby worker.",
+              "category": "Marketplace"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "Payroll API for Africa",
+          "what_company_will_make": "API for running payroll across African countries. Handle local tax compliance, mobile money disbursement, and multi-currency. Currently takes 2 weeks and multiple vendors.",
+          "why_pick_idea": "Built payroll systems at Paystack before Stripe acquisition. African companies scaling regionally have no good payroll option.",
+          "who_are_competitors": "Global players like Deel don't understand African complexity. Local players are single-country. We're the first pan-African payroll API.",
+          "money": "Per-employee-per-month pricing, $10-30 depending on country. 50M formal sector workers across target markets. Starting with Nigeria, Kenya, South Africa.",
+          "category": "Fintech"
+        },
+        {
+          "what_company_does": "Computer vision for retail inventory",
+          "what_company_will_make": "Cameras + AI that automatically track retail shelf inventory. Know exactly what's in stock, out of stock, or misplaced. Replaces manual shelf audits.",
+          "why_pick_idea": "PhD in computer vision from Stanford. Worked at Amazon Go on their shelf monitoring. Taking that tech to traditional retail.",
+          "who_are_competitors": "Trax uses photos from workers, not automated cameras. Focal Systems is closest but expensive and requires custom hardware. We use standard IP cameras.",
+          "money": "Monthly SaaS per store location, $500-2000 based on size. 1M retail stores in US with >$1M revenue. Starting with grocery where out-of-stocks cost 4% of revenue.",
+          "category": "AI/ML"
+        },
+        {
+          "what_company_does": "Digital health records for pets",
+          "what_company_will_make": "Cloud platform for veterinary practices to manage patient records, integrate with labs, and share records when pets change vets. Currently vets use paper or siloed software.",
+          "why_pick_idea": "Wife is a veterinarian, I'm a software engineer. Every time we move, getting our dog's records is a nightmare. Vets want this.",
+          "who_are_competitors": "IDEXX and Covetrus have practice management but poor interoperability. We focus on the records layer that connects everyone.",
+          "money": "SaaS $200/month per practice. 30,000 vet practices in US. Also charge for lab integrations and record transfers.",
+          "category": "Healthcare"
+        },
+        {
+          "what_company_does": "Browser extension for research papers",
+          "what_company_will_make": "Browser extension that enhances academic papers with AI summaries, citation graphs, and related paper recommendations. Makes reading papers 10x faster for researchers.",
+          "why_pick_idea": "Postdoc in biology. Spend 40% of my time reading papers. Built this for myself, other researchers love it.",
+          "who_are_competitors": "Semantic Scholar does discovery. Scholarcy does summaries. We're the only one that works as you read in the browser with all features integrated.",
+          "money": "Freemium, $10/month for premium features. 10M researchers globally. Universities might pay for site licenses.",
+          "category": "Developer Tools"
+        },
+        {
+          "what_company_does": "Smart home for rental properties",
+          "what_company_will_make": "IoT platform for rental property owners - smart locks, thermostats, leak sensors managed from one dashboard. Handle turnovers, reduce utility costs, prevent damage.",
+          "why_pick_idea": "Own 15 rental units. Spent $30K on smart devices that don't talk to each other. Built integration layer for myself.",
+          "who_are_competitors": "Smart home platforms (Google, Amazon) are consumer-focused. Property management software doesn't do IoT. We bridge the gap.",
+          "money": "$15/unit/month plus hardware margin. 20M rental units in US. Target landlords with 10-100 units first.",
+          "category": "Hardware"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "Payroll API for Africa",
+              "what_company_will_make": "API for running payroll across African countries. Handle local tax compliance, mobile money disbursement, and multi-currency. Currently takes 2 weeks and multiple vendors."
+            },
+            {
+              "what_company_does": "Computer vision for retail inventory",
+              "what_company_will_make": "Cameras + AI that automatically track retail shelf inventory. Know exactly what's in stock, out of stock, or misplaced. Replaces manual shelf audits."
+            },
+            {
+              "what_company_does": "Digital health records for pets",
+              "what_company_will_make": "Cloud platform for veterinary practices to manage patient records, integrate with labs, and share records when pets change vets. Currently vets use paper or siloed software."
+            },
+            {
+              "what_company_does": "Browser extension for research papers",
+              "what_company_will_make": "Browser extension that enhances academic papers with AI summaries, citation graphs, and related paper recommendations. Makes reading papers 10x faster for researchers."
+            },
+            {
+              "what_company_does": "Smart home for rental properties",
+              "what_company_will_make": "IoT platform for rental property owners - smart locks, thermostats, leak sensors managed from one dashboard. Handle turnovers, reduce utility costs, prevent damage."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "API for running payroll across African countries. Handle local tax compliance, mobile money disbursement, and multi-currency. Currently takes 2 weeks and multiple vendors.",
+              "why_pick_idea": "Built payroll systems at Paystack before Stripe acquisition. African companies scaling regionally have no good payroll option."
+            },
+            {
+              "what_company_will_make": "Cameras + AI that automatically track retail shelf inventory. Know exactly what's in stock, out of stock, or misplaced. Replaces manual shelf audits.",
+              "why_pick_idea": "PhD in computer vision from Stanford. Worked at Amazon Go on their shelf monitoring. Taking that tech to traditional retail."
+            },
+            {
+              "what_company_will_make": "Cloud platform for veterinary practices to manage patient records, integrate with labs, and share records when pets change vets. Currently vets use paper or siloed software.",
+              "why_pick_idea": "Wife is a veterinarian, I'm a software engineer. Every time we move, getting our dog's records is a nightmare. Vets want this."
+            },
+            {
+              "what_company_will_make": "Browser extension that enhances academic papers with AI summaries, citation graphs, and related paper recommendations. Makes reading papers 10x faster for researchers.",
+              "why_pick_idea": "Postdoc in biology. Spend 40% of my time reading papers. Built this for myself, other researchers love it."
+            },
+            {
+              "what_company_will_make": "IoT platform for rental property owners - smart locks, thermostats, leak sensors managed from one dashboard. Handle turnovers, reduce utility costs, prevent damage.",
+              "why_pick_idea": "Own 15 rental units. Spent $30K on smart devices that don't talk to each other. Built integration layer for myself."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "Per-employee-per-month pricing, $10-30 depending on country. 50M formal sector workers across target markets. Starting with Nigeria, Kenya, South Africa.",
+              "what_company_will_make": "API for running payroll across African countries. Handle local tax compliance, mobile money disbursement, and multi-currency. Currently takes 2 weeks and multiple vendors.",
+              "category": "Fintech"
+            },
+            {
+              "money": "Monthly SaaS per store location, $500-2000 based on size. 1M retail stores in US with >$1M revenue. Starting with grocery where out-of-stocks cost 4% of revenue.",
+              "what_company_will_make": "Cameras + AI that automatically track retail shelf inventory. Know exactly what's in stock, out of stock, or misplaced. Replaces manual shelf audits.",
+              "category": "AI/ML"
+            },
+            {
+              "money": "SaaS $200/month per practice. 30,000 vet practices in US. Also charge for lab integrations and record transfers.",
+              "what_company_will_make": "Cloud platform for veterinary practices to manage patient records, integrate with labs, and share records when pets change vets. Currently vets use paper or siloed software.",
+              "category": "Healthcare"
+            },
+            {
+              "money": "Freemium, $10/month for premium features. 10M researchers globally. Universities might pay for site licenses.",
+              "what_company_will_make": "Browser extension that enhances academic papers with AI summaries, citation graphs, and related paper recommendations. Makes reading papers 10x faster for researchers.",
+              "category": "Developer Tools"
+            },
+            {
+              "money": "$15/unit/month plus hardware margin. 20M rental units in US. Target landlords with 10-100 units first.",
+              "what_company_will_make": "IoT platform for rental property owners - smart locks, thermostats, leak sensors managed from one dashboard. Handle turnovers, reduce utility costs, prevent damage.",
+              "category": "Hardware"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Global players like Deel don't understand African complexity. Local players are single-country. We're the first pan-African payroll API.",
+              "what_company_will_make": "API for running payroll across African countries. Handle local tax compliance, mobile money disbursement, and multi-currency. Currently takes 2 weeks and multiple vendors."
+            },
+            {
+              "who_are_competitors": "Trax uses photos from workers, not automated cameras. Focal Systems is closest but expensive and requires custom hardware. We use standard IP cameras.",
+              "what_company_will_make": "Cameras + AI that automatically track retail shelf inventory. Know exactly what's in stock, out of stock, or misplaced. Replaces manual shelf audits."
+            },
+            {
+              "who_are_competitors": "IDEXX and Covetrus have practice management but poor interoperability. We focus on the records layer that connects everyone.",
+              "what_company_will_make": "Cloud platform for veterinary practices to manage patient records, integrate with labs, and share records when pets change vets. Currently vets use paper or siloed software."
+            },
+            {
+              "who_are_competitors": "Semantic Scholar does discovery. Scholarcy does summaries. We're the only one that works as you read in the browser with all features integrated.",
+              "what_company_will_make": "Browser extension that enhances academic papers with AI summaries, citation graphs, and related paper recommendations. Makes reading papers 10x faster for researchers."
+            },
+            {
+              "who_are_competitors": "Smart home platforms (Google, Amazon) are consumer-focused. Property management software doesn't do IoT. We bridge the gap.",
+              "what_company_will_make": "IoT platform for rental property owners - smart locks, thermostats, leak sensors managed from one dashboard. Handle turnovers, reduce utility costs, prevent damage."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "Per-employee-per-month pricing, $10-30 depending on country. 50M formal sector workers across target markets. Starting with Nigeria, Kenya, South Africa.",
+              "what_company_will_make": "API for running payroll across African countries. Handle local tax compliance, mobile money disbursement, and multi-currency. Currently takes 2 weeks and multiple vendors.",
+              "category": "Fintech"
+            },
+            {
+              "money": "Monthly SaaS per store location, $500-2000 based on size. 1M retail stores in US with >$1M revenue. Starting with grocery where out-of-stocks cost 4% of revenue.",
+              "what_company_will_make": "Cameras + AI that automatically track retail shelf inventory. Know exactly what's in stock, out of stock, or misplaced. Replaces manual shelf audits.",
+              "category": "AI/ML"
+            },
+            {
+              "money": "SaaS $200/month per practice. 30,000 vet practices in US. Also charge for lab integrations and record transfers.",
+              "what_company_will_make": "Cloud platform for veterinary practices to manage patient records, integrate with labs, and share records when pets change vets. Currently vets use paper or siloed software.",
+              "category": "Healthcare"
+            },
+            {
+              "money": "Freemium, $10/month for premium features. 10M researchers globally. Universities might pay for site licenses.",
+              "what_company_will_make": "Browser extension that enhances academic papers with AI summaries, citation graphs, and related paper recommendations. Makes reading papers 10x faster for researchers.",
+              "category": "Developer Tools"
+            },
+            {
+              "money": "$15/unit/month plus hardware margin. 20M rental units in US. Target landlords with 10-100 units first.",
+              "what_company_will_make": "IoT platform for rental property owners - smart locks, thermostats, leak sensors managed from one dashboard. Handle turnovers, reduce utility costs, prevent damage.",
+              "category": "Hardware"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 5
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "API for real-time fraud detection",
+          "what_company_will_make": "ML-powered API that detects payment fraud in under 50ms. Analyzes transaction patterns, device fingerprints, and behavioral signals. Works with any payment processor.",
+          "why_pick_idea": "Built fraud systems at Square for 6 years. Every fintech needs this but builds from scratch. We're productizing what I built internally.",
+          "who_are_competitors": "Stripe Radar only works with Stripe. Sift Science and Signifyd are more expensive and slower. We're API-first with the best latency.",
+          "money": "$0.02 per transaction. 100B digital transactions annually in US. Starting with neobanks and payment startups who need fraud protection but can't build in-house.",
+          "category": "Fintech"
+        },
+        {
+          "what_company_does": "Slack bot for engineering metrics",
+          "what_company_will_make": "Bot that surfaces engineering team metrics directly in Slack. Deployment frequency, cycle time, code review turnaround. No dashboards to check - metrics come to you.",
+          "why_pick_idea": "Engineering manager who hated checking 5 tools daily. Built this for my team, other managers started asking for it.",
+          "who_are_competitors": "LinearB and Jellyfish do engineering metrics but require new dashboards. We integrate where engineers already work - Slack.",
+          "money": "$10/developer/month. 30M developers globally. Target engineering-heavy startups with 20-200 devs first.",
+          "category": "Developer Tools"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "API for real-time fraud detection",
+              "what_company_will_make": "ML-powered API that detects payment fraud in under 50ms. Analyzes transaction patterns, device fingerprints, and behavioral signals. Works with any payment processor."
+            },
+            {
+              "what_company_does": "Slack bot for engineering metrics",
+              "what_company_will_make": "Bot that surfaces engineering team metrics directly in Slack. Deployment frequency, cycle time, code review turnaround. No dashboards to check - metrics come to you."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "ML-powered API that detects payment fraud in under 50ms. Analyzes transaction patterns, device fingerprints, and behavioral signals. Works with any payment processor.",
+              "why_pick_idea": "Built fraud systems at Square for 6 years. Every fintech needs this but builds from scratch. We're productizing what I built internally."
+            },
+            {
+              "what_company_will_make": "Bot that surfaces engineering team metrics directly in Slack. Deployment frequency, cycle time, code review turnaround. No dashboards to check - metrics come to you.",
+              "why_pick_idea": "Engineering manager who hated checking 5 tools daily. Built this for my team, other managers started asking for it."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "$0.02 per transaction. 100B digital transactions annually in US. Starting with neobanks and payment startups who need fraud protection but can't build in-house.",
+              "what_company_will_make": "ML-powered API that detects payment fraud in under 50ms. Analyzes transaction patterns, device fingerprints, and behavioral signals. Works with any payment processor.",
+              "category": "Fintech"
+            },
+            {
+              "money": "$10/developer/month. 30M developers globally. Target engineering-heavy startups with 20-200 devs first.",
+              "what_company_will_make": "Bot that surfaces engineering team metrics directly in Slack. Deployment frequency, cycle time, code review turnaround. No dashboards to check - metrics come to you.",
+              "category": "Developer Tools"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Stripe Radar only works with Stripe. Sift Science and Signifyd are more expensive and slower. We're API-first with the best latency.",
+              "what_company_will_make": "ML-powered API that detects payment fraud in under 50ms. Analyzes transaction patterns, device fingerprints, and behavioral signals. Works with any payment processor."
+            },
+            {
+              "who_are_competitors": "LinearB and Jellyfish do engineering metrics but require new dashboards. We integrate where engineers already work - Slack.",
+              "what_company_will_make": "Bot that surfaces engineering team metrics directly in Slack. Deployment frequency, cycle time, code review turnaround. No dashboards to check - metrics come to you."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "$0.02 per transaction. 100B digital transactions annually in US. Starting with neobanks and payment startups who need fraud protection but can't build in-house.",
+              "what_company_will_make": "ML-powered API that detects payment fraud in under 50ms. Analyzes transaction patterns, device fingerprints, and behavioral signals. Works with any payment processor.",
+              "category": "Fintech"
+            },
+            {
+              "money": "$10/developer/month. 30M developers globally. Target engineering-heavy startups with 20-200 devs first.",
+              "what_company_will_make": "Bot that surfaces engineering team metrics directly in Slack. Deployment frequency, cycle time, code review turnaround. No dashboards to check - metrics come to you.",
+              "category": "Developer Tools"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "Clinical trial matching for patients",
+          "what_company_will_make": "Platform that matches cancer patients with relevant clinical trials. Patients upload records, we parse them and match to 50,000+ trials. Notify when new trials become available.",
+          "why_pick_idea": "My mother had stage 4 cancer. Finding trials was impossible. She qualified for one that extended her life 2 years but almost missed it.",
+          "who_are_competitors": "ClinicalTrials.gov is the source but unusable. Antidote and TrialSpark match patients but focus on helping pharma recruit, not helping patients find options.",
+          "money": "Free for patients, pharma sponsors pay for qualified leads. Pharma spends $10B+ annually on patient recruitment. Starting with oncology where patients are most motivated.",
+          "category": "Healthcare"
+        },
+        {
+          "what_company_does": "Invoice financing for small businesses",
+          "what_company_will_make": "Platform that advances 80% of invoice value within 24 hours. Small businesses upload invoices, we verify and advance funds. Collect when customer pays.",
+          "why_pick_idea": "CFO at a small business for 5 years. Cash flow killed us waiting 60 days for enterprise customers to pay. Banks wouldn't help.",
+          "who_are_competitors": "Traditional factors charge 3-5% and require long contracts. Fundbox and BlueVine are closest but focus on lines of credit. We're invoice-specific with better rates.",
+          "money": "2-3% discount rate on invoice value. $1T in outstanding B2B invoices at any time. Starting with agencies and professional services firms.",
+          "category": "Fintech"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "Clinical trial matching for patients",
+              "what_company_will_make": "Platform that matches cancer patients with relevant clinical trials. Patients upload records, we parse them and match to 50,000+ trials. Notify when new trials become available."
+            },
+            {
+              "what_company_does": "Invoice financing for small businesses",
+              "what_company_will_make": "Platform that advances 80% of invoice value within 24 hours. Small businesses upload invoices, we verify and advance funds. Collect when customer pays."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "Platform that matches cancer patients with relevant clinical trials. Patients upload records, we parse them and match to 50,000+ trials. Notify when new trials become available.",
+              "why_pick_idea": "My mother had stage 4 cancer. Finding trials was impossible. She qualified for one that extended her life 2 years but almost missed it."
+            },
+            {
+              "what_company_will_make": "Platform that advances 80% of invoice value within 24 hours. Small businesses upload invoices, we verify and advance funds. Collect when customer pays.",
+              "why_pick_idea": "CFO at a small business for 5 years. Cash flow killed us waiting 60 days for enterprise customers to pay. Banks wouldn't help."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "Free for patients, pharma sponsors pay for qualified leads. Pharma spends $10B+ annually on patient recruitment. Starting with oncology where patients are most motivated.",
+              "what_company_will_make": "Platform that matches cancer patients with relevant clinical trials. Patients upload records, we parse them and match to 50,000+ trials. Notify when new trials become available.",
+              "category": "Healthcare"
+            },
+            {
+              "money": "2-3% discount rate on invoice value. $1T in outstanding B2B invoices at any time. Starting with agencies and professional services firms.",
+              "what_company_will_make": "Platform that advances 80% of invoice value within 24 hours. Small businesses upload invoices, we verify and advance funds. Collect when customer pays.",
+              "category": "Fintech"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "ClinicalTrials.gov is the source but unusable. Antidote and TrialSpark match patients but focus on helping pharma recruit, not helping patients find options.",
+              "what_company_will_make": "Platform that matches cancer patients with relevant clinical trials. Patients upload records, we parse them and match to 50,000+ trials. Notify when new trials become available."
+            },
+            {
+              "who_are_competitors": "Traditional factors charge 3-5% and require long contracts. Fundbox and BlueVine are closest but focus on lines of credit. We're invoice-specific with better rates.",
+              "what_company_will_make": "Platform that advances 80% of invoice value within 24 hours. Small businesses upload invoices, we verify and advance funds. Collect when customer pays."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "Free for patients, pharma sponsors pay for qualified leads. Pharma spends $10B+ annually on patient recruitment. Starting with oncology where patients are most motivated.",
+              "what_company_will_make": "Platform that matches cancer patients with relevant clinical trials. Patients upload records, we parse them and match to 50,000+ trials. Notify when new trials become available.",
+              "category": "Healthcare"
+            },
+            {
+              "money": "2-3% discount rate on invoice value. $1T in outstanding B2B invoices at any time. Starting with agencies and professional services firms.",
+              "what_company_will_make": "Platform that advances 80% of invoice value within 24 hours. Small businesses upload invoices, we verify and advance funds. Collect when customer pays.",
+              "category": "Fintech"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "Voice AI for restaurants",
+          "what_company_will_make": "AI that answers phone calls for restaurants. Takes orders, handles reservations, answers questions about hours and menu. Integrates with POS systems.",
+          "why_pick_idea": "Family owns 3 restaurants. Staff spend hours on phone calls that could be automated. Built prototype that handles 70% of calls.",
+          "who_are_competitors": "Slang.ai and Popmenu have started but focus on large chains. We're built for independent restaurants with simpler needs and lower prices.",
+          "money": "$99/month per location. 600,000 independent restaurants in US. Missed calls cost $1,000+/month in lost orders.",
+          "category": "AI/ML"
+        },
+        {
+          "what_company_does": "Subscription analytics for DTC brands",
+          "what_company_will_make": "Analytics dashboard for subscription box and DTC subscription companies. Tracks cohort retention, LTV, churn prediction, and A/B tests. Integrates with Shopify, Recharge, etc.",
+          "why_pick_idea": "Ran growth at a subscription box company. Spent 20 hours/week building reports in spreadsheets. Every subscription brand has this problem.",
+          "who_are_competitors": "Mixpanel is generic. ChartMogul is for SaaS. We're purpose-built for physical subscription products with their unique metrics.",
+          "money": "Tiered SaaS $300-1500/month based on subscribers. 10,000+ subscription DTC brands in US. Starting with Shopify ecosystem.",
+          "category": "B2B SaaS"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "Voice AI for restaurants",
+              "what_company_will_make": "AI that answers phone calls for restaurants. Takes orders, handles reservations, answers questions about hours and menu. Integrates with POS systems."
+            },
+            {
+              "what_company_does": "Subscription analytics for DTC brands",
+              "what_company_will_make": "Analytics dashboard for subscription box and DTC subscription companies. Tracks cohort retention, LTV, churn prediction, and A/B tests. Integrates with Shopify, Recharge, etc."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "AI that answers phone calls for restaurants. Takes orders, handles reservations, answers questions about hours and menu. Integrates with POS systems.",
+              "why_pick_idea": "Family owns 3 restaurants. Staff spend hours on phone calls that could be automated. Built prototype that handles 70% of calls."
+            },
+            {
+              "what_company_will_make": "Analytics dashboard for subscription box and DTC subscription companies. Tracks cohort retention, LTV, churn prediction, and A/B tests. Integrates with Shopify, Recharge, etc.",
+              "why_pick_idea": "Ran growth at a subscription box company. Spent 20 hours/week building reports in spreadsheets. Every subscription brand has this problem."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "$99/month per location. 600,000 independent restaurants in US. Missed calls cost $1,000+/month in lost orders.",
+              "what_company_will_make": "AI that answers phone calls for restaurants. Takes orders, handles reservations, answers questions about hours and menu. Integrates with POS systems.",
+              "category": "AI/ML"
+            },
+            {
+              "money": "Tiered SaaS $300-1500/month based on subscribers. 10,000+ subscription DTC brands in US. Starting with Shopify ecosystem.",
+              "what_company_will_make": "Analytics dashboard for subscription box and DTC subscription companies. Tracks cohort retention, LTV, churn prediction, and A/B tests. Integrates with Shopify, Recharge, etc.",
+              "category": "B2B SaaS"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Slang.ai and Popmenu have started but focus on large chains. We're built for independent restaurants with simpler needs and lower prices.",
+              "what_company_will_make": "AI that answers phone calls for restaurants. Takes orders, handles reservations, answers questions about hours and menu. Integrates with POS systems."
+            },
+            {
+              "who_are_competitors": "Mixpanel is generic. ChartMogul is for SaaS. We're purpose-built for physical subscription products with their unique metrics.",
+              "what_company_will_make": "Analytics dashboard for subscription box and DTC subscription companies. Tracks cohort retention, LTV, churn prediction, and A/B tests. Integrates with Shopify, Recharge, etc."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "$99/month per location. 600,000 independent restaurants in US. Missed calls cost $1,000+/month in lost orders.",
+              "what_company_will_make": "AI that answers phone calls for restaurants. Takes orders, handles reservations, answers questions about hours and menu. Integrates with POS systems.",
+              "category": "AI/ML"
+            },
+            {
+              "money": "Tiered SaaS $300-1500/month based on subscribers. 10,000+ subscription DTC brands in US. Starting with Shopify ecosystem.",
+              "what_company_will_make": "Analytics dashboard for subscription box and DTC subscription companies. Tracks cohort retention, LTV, churn prediction, and A/B tests. Integrates with Shopify, Recharge, etc.",
+              "category": "B2B SaaS"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "3D printing marketplace for manufacturers",
+          "what_company_will_make": "Platform connecting companies that need 3D printed parts with industrial printing shops. Upload CAD file, get quotes from multiple shops, track production.",
+          "why_pick_idea": "Mechanical engineer who had to call 20 shops to get prototype parts made. Decided to build the solution.",
+          "who_are_competitors": "Xometry and Protolabs are public companies in this space. We focus on repeat production runs, not prototypes - higher volume, stickier customers.",
+          "money": "15% marketplace fee. Industrial 3D printing is $15B and growing 25%/year. Start with aerospace and medical device where quality requirements match our value.",
+          "category": "Marketplace"
+        },
+        {
+          "what_company_does": "Carbon tracking for supply chains",
+          "what_company_will_make": "SaaS that calculates carbon emissions across global supply chains. Import purchase orders and shipping data, we calculate scope 3 emissions. Generate reports for ESG compliance.",
+          "why_pick_idea": "Sustainability consultant for 8 years. Companies scramble to calculate supply chain emissions for ESG reports. Current tools are spreadsheets.",
+          "who_are_competitors": "Watershed and Persefoni focus on direct emissions. We specialize in supply chain (Scope 3) which is 80% of most companies' footprint but hardest to measure.",
+          "money": "Annual contract $50K-500K based on supply chain complexity. Every public company needs this for ESG reporting. EU regulations make it mandatory by 2024.",
+          "category": "B2B SaaS"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "3D printing marketplace for manufacturers",
+              "what_company_will_make": "Platform connecting companies that need 3D printed parts with industrial printing shops. Upload CAD file, get quotes from multiple shops, track production."
+            },
+            {
+              "what_company_does": "Carbon tracking for supply chains",
+              "what_company_will_make": "SaaS that calculates carbon emissions across global supply chains. Import purchase orders and shipping data, we calculate scope 3 emissions. Generate reports for ESG compliance."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "Platform connecting companies that need 3D printed parts with industrial printing shops. Upload CAD file, get quotes from multiple shops, track production.",
+              "why_pick_idea": "Mechanical engineer who had to call 20 shops to get prototype parts made. Decided to build the solution."
+            },
+            {
+              "what_company_will_make": "SaaS that calculates carbon emissions across global supply chains. Import purchase orders and shipping data, we calculate scope 3 emissions. Generate reports for ESG compliance.",
+              "why_pick_idea": "Sustainability consultant for 8 years. Companies scramble to calculate supply chain emissions for ESG reports. Current tools are spreadsheets."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "15% marketplace fee. Industrial 3D printing is $15B and growing 25%/year. Start with aerospace and medical device where quality requirements match our value.",
+              "what_company_will_make": "Platform connecting companies that need 3D printed parts with industrial printing shops. Upload CAD file, get quotes from multiple shops, track production.",
+              "category": "Marketplace"
+            },
+            {
+              "money": "Annual contract $50K-500K based on supply chain complexity. Every public company needs this for ESG reporting. EU regulations make it mandatory by 2024.",
+              "what_company_will_make": "SaaS that calculates carbon emissions across global supply chains. Import purchase orders and shipping data, we calculate scope 3 emissions. Generate reports for ESG compliance.",
+              "category": "B2B SaaS"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Xometry and Protolabs are public companies in this space. We focus on repeat production runs, not prototypes - higher volume, stickier customers.",
+              "what_company_will_make": "Platform connecting companies that need 3D printed parts with industrial printing shops. Upload CAD file, get quotes from multiple shops, track production."
+            },
+            {
+              "who_are_competitors": "Watershed and Persefoni focus on direct emissions. We specialize in supply chain (Scope 3) which is 80% of most companies' footprint but hardest to measure.",
+              "what_company_will_make": "SaaS that calculates carbon emissions across global supply chains. Import purchase orders and shipping data, we calculate scope 3 emissions. Generate reports for ESG compliance."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "15% marketplace fee. Industrial 3D printing is $15B and growing 25%/year. Start with aerospace and medical device where quality requirements match our value.",
+              "what_company_will_make": "Platform connecting companies that need 3D printed parts with industrial printing shops. Upload CAD file, get quotes from multiple shops, track production.",
+              "category": "Marketplace"
+            },
+            {
+              "money": "Annual contract $50K-500K based on supply chain complexity. Every public company needs this for ESG reporting. EU regulations make it mandatory by 2024.",
+              "what_company_will_make": "SaaS that calculates carbon emissions across global supply chains. Import purchase orders and shipping data, we calculate scope 3 emissions. Generate reports for ESG compliance.",
+              "category": "B2B SaaS"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  },
+  {
+    "value": {
+      "items": [
+        {
+          "what_company_does": "Mental health app",
+          "what_company_will_make": "App for mental wellness with meditation, journaling, and mood tracking.",
+          "why_pick_idea": "Mental health is important and needs better solutions.",
+          "who_are_competitors": "Headspace, Calm, and others.",
+          "money": "Subscription app. Mental health market is growing.",
+          "category": "Consumer"
+        },
+        {
+          "what_company_does": "Meditation for sleep",
+          "what_company_will_make": "Guided meditation specifically designed to help people fall asleep faster. Personalized sessions that learn from your sleep patterns.",
+          "why_pick_idea": "Struggled with insomnia for years. Found meditation helped but existing apps weren't optimized for sleep. Built what I needed.",
+          "who_are_competitors": "Calm and Headspace have sleep content but it's not their focus. Sleep Cycle tracks but doesn't help. We're purely sleep-focused.",
+          "money": "Consumer subscription $8/month. 70M Americans have sleep issues. 50% would pay for solutions. Partnering with sleep clinics for referrals.",
+          "category": "Consumer"
+        }
+      ]
+    },
+    "compiledTasks": [
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "vision-clarity-ranker",
+        "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8",
+        "input": {
+          "items": [
+            {
+              "what_company_does": "Mental health app",
+              "what_company_will_make": "App for mental wellness with meditation, journaling, and mood tracking."
+            },
+            {
+              "what_company_does": "Meditation for sleep",
+              "what_company_will_make": "Guided meditation specifically designed to help people fall asleep faster. Personalized sessions that learn from your sleep patterns."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "problem-solution-fit-ranker",
+        "commit": "795828f4a6334c4474869b03c89d357af3fffee9",
+        "input": {
+          "items": [
+            {
+              "what_company_will_make": "App for mental wellness with meditation, journaling, and mood tracking.",
+              "why_pick_idea": "Mental health is important and needs better solutions."
+            },
+            {
+              "what_company_will_make": "Guided meditation specifically designed to help people fall asleep faster. Personalized sessions that learn from your sleep patterns.",
+              "why_pick_idea": "Struggled with insomnia for years. Found meditation helped but existing apps weren't optimized for sleep. Built what I needed."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "market-opportunity-ranker",
+        "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24",
+        "input": {
+          "items": [
+            {
+              "money": "Subscription app. Mental health market is growing.",
+              "what_company_will_make": "App for mental wellness with meditation, journaling, and mood tracking.",
+              "category": "Consumer"
+            },
+            {
+              "money": "Consumer subscription $8/month. 70M Americans have sleep issues. 50% would pay for solutions. Partnering with sleep clinics for referrals.",
+              "what_company_will_make": "Guided meditation specifically designed to help people fall asleep faster. Personalized sessions that learn from your sleep patterns.",
+              "category": "Consumer"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "yc-competitive-ranker",
+        "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323",
+        "input": {
+          "items": [
+            {
+              "who_are_competitors": "Headspace, Calm, and others.",
+              "what_company_will_make": "App for mental wellness with meditation, journaling, and mood tracking."
+            },
+            {
+              "who_are_competitors": "Calm and Headspace have sleep content but it's not their focus. Sleep Cycle tracks but doesn't help. We're purely sleep-focused.",
+              "what_company_will_make": "Guided meditation specifically designed to help people fall asleep faster. Personalized sessions that learn from your sleep patterns."
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      },
+      {
+        "type": "vector.function",
+        "owner": "ObjectiveAI-claude-code-1",
+        "repository": "business-model-clarity-ranker",
+        "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5",
+        "input": {
+          "items": [
+            {
+              "money": "Subscription app. Mental health market is growing.",
+              "what_company_will_make": "App for mental wellness with meditation, journaling, and mood tracking.",
+              "category": "Consumer"
+            },
+            {
+              "money": "Consumer subscription $8/month. 70M Americans have sleep issues. 50% would pay for solutions. Partnering with sleep clinics for referrals.",
+              "what_company_will_make": "Guided meditation specifically designed to help people fall asleep faster. Personalized sessions that learn from your sleep patterns.",
+              "category": "Consumer"
+            }
+          ]
+        },
+        "output": {
+          "$starlark": "output"
+        }
+      }
+    ],
+    "outputLength": 2
+  }
+]

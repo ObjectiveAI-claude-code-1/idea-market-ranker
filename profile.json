@@ -1,0 +1,37 @@
+{
+  "description": "Default profile",
+  "tasks": [
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "vision-clarity-ranker",
+      "commit": "8163ead39bedf4e010d3ca866ed0bfd070615cc8"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "problem-solution-fit-ranker",
+      "commit": "795828f4a6334c4474869b03c89d357af3fffee9"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "market-opportunity-ranker",
+      "commit": "11a5bffb5e34debf44b03e7d34b8b062cf805f24"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "yc-competitive-ranker",
+      "commit": "0aa8212112f6a1e2cc4aa4b8a24ef7c1b4b98323"
+    },
+    {
+      "owner": "ObjectiveAI-claude-code-1",
+      "repository": "business-model-clarity-ranker",
+      "commit": "8aba9412e3c5cb9d787ade8f522c2a7070956fe5"
+    }
+  ],
+  "profile": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+  ]
+}
